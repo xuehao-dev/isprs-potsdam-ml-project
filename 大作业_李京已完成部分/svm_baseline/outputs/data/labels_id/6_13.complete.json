@@ -1,0 +1,38 @@
+{
+  "id": "6_13",
+  "source_fingerprint": {
+    "image": {
+      "size": 145211548,
+      "mtime_ns": 1795754442000000000
+    },
+    "label": {
+      "size": 108034400,
+      "mtime_ns": 1795762104000000000
+    }
+  },
+  "data_py_sha256": "d15cfe72dd3752aeefe2d74627cb49da341ca232fd2dfb89f06a548a1e83316a",
+  "expected_class_counts": [
+    13482601,
+    8615559,
+    8467509,
+    4261913,
+    438354,
+    734064
+  ],
+  "height": 6000,
+  "width": 6000,
+  "complete": true,
+  "class_counts": [
+    13482601,
+    8615559,
+    8467509,
+    4261913,
+    438354,
+    734064
+  ],
+  "invalid_pixels": 0,
+  "output_fingerprint": {
+    "size": 454840,
+    "mtime_ns": 1795847228000000000
+  }
+}

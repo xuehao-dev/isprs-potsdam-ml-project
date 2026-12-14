@@ -1,0 +1,37 @@
+{
+  "run_key": "a9edf5175cb6294d0aa42f9e6d9c4a158ac082c5e3f93b9e2da363984926d7f0",
+  "model_hashes": {
+    "SVM-1": "f376d9117eca43949df9286c7da49b0a19652b15c039f349fe83a4c29be1f125",
+    "SVM-2": "ba87b29fe12523f46cad10536e0ee1a3c2e99b2837d35a9390824bb09e9c0796",
+    "SVM-3": "2f0edbdce4cabbf2c36a7749d70e1a820d2ef79c7c81312179a7a5090490cbbd",
+    "SVM-4": "1f2924130974b9bc654b019a17f5254d0420409a3004602036c254c81dc0d06c"
+  },
+  "selected_feature_before_test": "SVM-4",
+  "selection_rule": "只按独立验证均匀样本的固定六类Macro-F1选特征组，同分按mIoU；各组参数仅由训练影像分组CV选择",
+  "inference_engine": "vectorized_svc",
+  "native_svc_parity_before_test": {
+    "SVM-1": {
+      "checked_pixels": 9000,
+      "prediction_mismatches": 0
+    },
+    "SVM-2": {
+      "checked_pixels": 9000,
+      "prediction_mismatches": 0
+    },
+    "SVM-3": {
+      "checked_pixels": 9000,
+      "prediction_mismatches": 0
+    },
+    "SVM-4": {
+      "checked_pixels": 9000,
+      "prediction_mismatches": 0
+    }
+  },
+  "prediction_jobs": 6,
+  "inference_batch_size": 1024,
+  "native_svc_audit_pixels_per_block": 64,
+  "exact_deduplication": "SVM-1/SVM-2在分块内按完全相同的4个uint8波段去重计算，再按inverse还原全部像素；SVM-3/SVM-4不去重",
+  "checkpoint_policy": "每10个物理块关闭并刷写GeoTIFF，再保存累计混淆矩阵和下一块编号；同一run_key可续算",
+  "inference_note": "向量化模式仅将原SVC核计算和OVO系数投票重排为float64 BLAS；不近似核、不删支持向量；近零边界回退原生predict",
+  "test_policy": "冻结全部模型后，四组各自覆盖所有测试影像全部有效像素；不依据测试结果重选模型或参数"
+}

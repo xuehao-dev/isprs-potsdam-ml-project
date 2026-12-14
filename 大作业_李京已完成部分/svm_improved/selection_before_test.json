@@ -1,0 +1,6 @@
+{
+  "n": 12000,
+  "feature_set": "SVM-4",
+  "validation_macro_f1": 0.6060541425931795,
+  "validation_miou": 0.45084459527981396
+}

@@ -1,0 +1,7 @@
+{
+  "cpu_name": "AMD Ryzen 7 5800H with Radeon Graphics",
+  "cpu_name_source": "Windows registry HARDWARE/DESCRIPTION/System/CentralProcessor/0/ProcessorNameString",
+  "physical_cores": 8,
+  "logical_threads": 16,
+  "total_memory_bytes": 14877257728
+}

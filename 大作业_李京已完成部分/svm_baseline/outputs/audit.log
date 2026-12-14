@@ -1,0 +1,39 @@
+2026-11-28 14:11:51,274 CPLE_AppDefined in top_potsdam_2_10_RGBIR.tif: TIFFReadDirectory:Sum of Photometric type-related color channels and ExtraSamples doesn't match SamplesPerPixel. Defining non-color channels as ExtraSamples.
+2026-11-28 14:12:53,179 CPLE_AppDefined in top_potsdam_2_10_RGBIR.tif: TIFFReadDirectory:Sum of Photometric type-related color channels and ExtraSamples doesn't match SamplesPerPixel. Defining non-color channels as ExtraSamples.
+2026-11-28 14:12:53,208 CPLE_AppDefined in TIFFReadDirectory:Sum of Photometric type-related color channels and ExtraSamples doesn't match SamplesPerPixel. Defining non-color channels as ExtraSamples.
+2026-11-28 14:12:57,842 AUDIT 2_10 counts=[7433797, 5447007, 15182061, 2679388, 313148, 4944599] invalid=0
+2026-11-28 14:12:57,866 CPLE_AppDefined in top_potsdam_2_11_RGBIR.tif: TIFFReadDirectory:Sum of Photometric type-related color channels and ExtraSamples doesn't match SamplesPerPixel. Defining non-color channels as ExtraSamples.
+2026-11-28 14:12:57,891 CPLE_AppDefined in TIFFReadDirectory:Sum of Photometric type-related color channels and ExtraSamples doesn't match SamplesPerPixel. Defining non-color channels as ExtraSamples.
+2026-11-28 14:13:02,729 AUDIT 2_11 counts=[8179469, 3639401, 13233674, 7772916, 290622, 2883918] invalid=0
+2026-11-28 14:13:02,755 CPLE_AppDefined in top_potsdam_2_12_RGBIR.tif: TIFFReadDirectory:Sum of Photometric type-related color channels and ExtraSamples doesn't match SamplesPerPixel. Defining non-color channels as ExtraSamples.
+2026-11-28 14:13:02,766 CPLE_AppDefined in TIFFReadDirectory:Sum of Photometric type-related color channels and ExtraSamples doesn't match SamplesPerPixel. Defining non-color channels as ExtraSamples.
+2026-11-28 14:13:07,416 AUDIT 2_12 counts=[6912828, 3571645, 18322600, 6633002, 326262, 233663] invalid=0
+2026-11-28 14:13:07,445 CPLE_AppDefined in top_potsdam_2_13_RGBIR.tif: TIFFReadDirectory:Sum of Photometric type-related color channels and ExtraSamples doesn't match SamplesPerPixel. Defining non-color channels as ExtraSamples.
+2026-11-28 14:13:07,457 CPLE_AppDefined in TIFFReadDirectory:Sum of Photometric type-related color channels and ExtraSamples doesn't match SamplesPerPixel. Defining non-color channels as ExtraSamples.
+2026-11-28 14:13:11,890 AUDIT 2_13 counts=[8882718, 6659996, 10948401, 8392517, 421248, 695120] invalid=0
+2026-11-28 14:13:11,957 CPLE_AppDefined in top_potsdam_2_14_RGBIR.tif: TIFFReadDirectory:Sum of Photometric type-related color channels and ExtraSamples doesn't match SamplesPerPixel. Defining non-color channels as ExtraSamples.
+2026-11-28 14:13:11,974 CPLE_AppDefined in TIFFReadDirectory:Sum of Photometric type-related color channels and ExtraSamples doesn't match SamplesPerPixel. Defining non-color channels as ExtraSamples.
+2026-11-28 14:13:16,375 AUDIT 2_14 counts=[5538723, 2479903, 14856280, 12779005, 216918, 129171] invalid=0
+2026-11-28 14:13:16,399 CPLE_AppDefined in top_potsdam_3_10_RGBIR.tif: TIFFReadDirectory:Sum of Photometric type-related color channels and ExtraSamples doesn't match SamplesPerPixel. Defining non-color channels as ExtraSamples.
+2026-11-28 14:13:16,418 CPLE_AppDefined in TIFFReadDirectory:Sum of Photometric type-related color channels and ExtraSamples doesn't match SamplesPerPixel. Defining non-color channels as ExtraSamples.
+2026-11-28 14:13:21,131 AUDIT 3_10 counts=[8338198, 5128149, 11428326, 8780245, 434615, 1890467] invalid=0
+2026-11-28 14:13:21,157 CPLE_AppDefined in top_potsdam_3_11_RGBIR.tif: TIFFReadDirectory:Sum of Photometric type-related color channels and ExtraSamples doesn't match SamplesPerPixel. Defining non-color channels as ExtraSamples.
+2026-11-28 14:13:21,179 CPLE_AppDefined in TIFFReadDirectory:Sum of Photometric type-related color channels and ExtraSamples doesn't match SamplesPerPixel. Defining non-color channels as ExtraSamples.
+2026-11-28 14:13:25,925 AUDIT 3_11 counts=[9628526, 6346450, 11839249, 6359149, 410366, 1416260] invalid=0
+2026-11-28 14:13:25,948 CPLE_AppDefined in top_potsdam_3_12_RGBIR.tif: TIFFReadDirectory:Sum of Photometric type-related color channels and ExtraSamples doesn't match SamplesPerPixel. Defining non-color channels as ExtraSamples.
+2026-11-28 14:13:25,969 CPLE_AppDefined in TIFFReadDirectory:Sum of Photometric type-related color channels and ExtraSamples doesn't match SamplesPerPixel. Defining non-color channels as ExtraSamples.
+2026-11-28 14:13:30,672 AUDIT 3_12 counts=[10554635, 8766924, 7629351, 7534216, 628926, 885948] invalid=0
+2026-11-28 14:13:30,699 CPLE_AppDefined in top_potsdam_3_13_RGBIR.tif: TIFFReadDirectory:Sum of Photometric type-related color channels and ExtraSamples doesn't match SamplesPerPixel. Defining non-color channels as ExtraSamples.
+2026-11-28 14:13:30,715 CPLE_AppDefined in TIFFReadDirectory:Sum of Photometric type-related color channels and ExtraSamples doesn't match SamplesPerPixel. Defining non-color channels as ExtraSamples.
+2026-11-28 14:13:35,331 AUDIT 3_13 counts=[9036269, 8875720, 8306384, 8309987, 617800, 853840] invalid=0
+2026-11-28 14:13:35,364 CPLE_AppDefined in top_potsdam_3_14_RGBIR.tif: TIFFReadDirectory:Sum of Photometric type-related color channels and ExtraSamples doesn't match SamplesPerPixel. Defining non-color channels as ExtraSamples.
+2026-11-28 14:13:35,381 CPLE_AppDefined in TIFFReadDirectory:Sum of Photometric type-related color channels and ExtraSamples doesn't match SamplesPerPixel. Defining non-color channels as ExtraSamples.
+2026-11-28 14:13:39,864 AUDIT 3_14 counts=[7558153, 7905877, 9741747, 9276983, 430255, 1086985] invalid=0
+2026-11-28 14:13:39,891 CPLE_AppDefined in top_potsdam_4_10_RGBIR.tif: TIFFReadDirectory:Sum of Photometric type-related color channels and ExtraSamples doesn't match SamplesPerPixel. Defining non-color channels as ExtraSamples.
+2026-11-28 14:13:39,917 CPLE_AppDefined in TIFFReadDirectory:Sum of Photometric type-related color channels and ExtraSamples doesn't match SamplesPerPixel. Defining non-color channels as ExtraSamples.
+2026-11-28 14:13:44,233 AUDIT 4_10 counts=[6806382, 8658500, 10730811, 7147886, 469987, 2186434] invalid=0
+2026-11-28 14:13:44,261 CPLE_AppDefined in top_potsdam_4_11_RGBIR.tif: TIFFReadDirectory:Sum of Photometric type-related color channels and ExtraSamples doesn't match SamplesPerPixel. Defining non-color channels as ExtraSamples.
+2026-11-28 14:13:44,278 CPLE_AppDefined in TIFFReadDirectory:Sum of Photometric type-related color channels and ExtraSamples doesn't match SamplesPerPixel. Defining non-color channels as ExtraSamples.
+2026-11-28 14:13:48,607 AUDIT 4_11 counts=[8873888, 10842847, 8257913, 6774054, 458350, 792948] invalid=0
+2026-11-28 14:13:48,638 CPLE_AppDefined in top_potsdam_4_12_RGBIR.tif: TIFFReadDirectory:Sum of Photometric type-related color channels and ExtraSamples doesn't match SamplesPerPixel. Defining non-color channels as ExtraSamples.
+2026-11-28 14:13:48,655 CPLE_AppDefined in TIFFReadDirectory:Sum of Photometric type-related color channels and ExtraSamples doesn't match SamplesPerPixel. Defining non-color channels as ExtraSamples.

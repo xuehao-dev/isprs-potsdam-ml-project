@@ -1,0 +1,39 @@
+{
+  "seed": 20261128,
+  "train_samples": 12000,
+  "validation_per_image": 8333,
+  "candidate_per_image": 50000,
+  "block": 608,
+  "halo": 32,
+  "glcm_cell": 32,
+  "glcm_levels": 16,
+  "cv_folds": 3,
+  "jobs": 2,
+  "svc_cache_mb": 64,
+  "pca_components": null,
+  "prediction_jobs": 4,
+  "inference_batch_size": 1024,
+  "inference_engine": "vectorized_svc",
+  "linear_C": [
+    1,
+    10,
+    100
+  ],
+  "rbf_C": [
+    10,
+    100,
+    1000
+  ],
+  "rbf_gamma": [
+    "scale",
+    0.001,
+    0.01,
+    0.1
+  ],
+  "learning_sizes": [
+    600,
+    1800,
+    12000
+  ],
+  "rationale": "独立改进实验：扩大样本与44维多尺度特征；固定统一验证坐标；只按训练CV和验证选型。"
+}

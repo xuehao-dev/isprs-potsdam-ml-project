@@ -1,0 +1,34 @@
+{
+  "reference": "Potsdam DGEN; Kappa inferred from 80.43% plus 4.04 points in the comparison text, which conflicts with 74.47% in the preceding section.",
+  "evaluation": "Local held-out test; the paper uses a different image split.",
+  "metrics": {
+    "oa": {
+      "reference": 0.8931,
+      "threshold": 0.80379,
+      "held_out_score": 0.6805525972222223,
+      "relative_shortfall": 0.23798835827765952,
+      "meets_target": false
+    },
+    "kappa": {
+      "reference": 0.8447,
+      "threshold": 0.7602300000000001,
+      "held_out_score": 0.589975944877506,
+      "relative_shortfall": 0.3015556471202722,
+      "meets_target": false
+    },
+    "macro_f1": {
+      "reference": 0.8661,
+      "threshold": 0.77949,
+      "held_out_score": 0.5831100256026218,
+      "relative_shortfall": 0.3267405315753125,
+      "meets_target": false
+    },
+    "miou": {
+      "reference": 0.7708,
+      "threshold": 0.69372,
+      "held_out_score": 0.43327902753269504,
+      "relative_shortfall": 0.43788398088648806,
+      "meets_target": false
+    }
+  }
+}

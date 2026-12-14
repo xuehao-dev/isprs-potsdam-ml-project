@@ -1,0 +1,217 @@
+{
+  "run_key": "a9edf5175cb6294d0aa42f9e6d9c4a158ac082c5e3f93b9e2da363984926d7f0",
+  "selected_feature_before_test": "SVM-4",
+  "purpose": "仅定性分析原生分辨率局部区域，不参与模型选择或定量评价",
+  "selection_inputs": "仅导出ID真值计数，所有模型共享同一组坐标",
+  "window_policy": "512像素网格；边缘额外锚定末端以保持完整窗口；影像不足512时使用实际尺寸；无重采样",
+  "tie_policy": "影像ID字典序、row升序、col升序；优先不同测试影像",
+  "class_names": [
+    "不透水面",
+    "建筑物",
+    "低矮植被",
+    "树木",
+    "汽车",
+    "背景/其他"
+  ],
+  "regions": [
+    {
+      "id": "6_10",
+      "row": 5488,
+      "col": 3584,
+      "height": 512,
+      "width": 512,
+      "class_counts": [
+        164685,
+        0,
+        11062,
+        34177,
+        52220,
+        0
+      ],
+      "valid_pixels": 262144,
+      "invalid_pixels": 0,
+      "region": "car",
+      "title": "汽车密集区域",
+      "selection_score": 0.1992034912109375,
+      "selection_rule": "优先未使用的测试影像，在其512原生窗口中最大化count[4]/valid_pixels；同分按ID、行、列顺序取首个",
+      "target_class_ids": [
+        4
+      ],
+      "target_present": true
+    },
+    {
+      "id": "2_12",
+      "row": 1536,
+      "col": 1536,
+      "height": 512,
+      "width": 512,
+      "class_counts": [
+        1358,
+        0,
+        131878,
+        127957,
+        0,
+        951
+      ],
+      "valid_pixels": 262144,
+      "invalid_pixels": 0,
+      "region": "vegetation",
+      "title": "低矮植被与树木混合区域",
+      "selection_score": 0.4881172180175781,
+      "selection_rule": "优先未使用的测试影像，在其512原生窗口中最大化min(count[2],count[3])/valid_pixels；同分按ID、行、列顺序取首个",
+      "target_class_ids": [
+        2,
+        3
+      ],
+      "target_present": true
+    },
+    {
+      "id": "4_15",
+      "row": 2048,
+      "col": 5120,
+      "height": 512,
+      "width": 512,
+      "class_counts": [
+        117996,
+        136343,
+        643,
+        6336,
+        0,
+        826
+      ],
+      "valid_pixels": 262144,
+      "invalid_pixels": 0,
+      "region": "built",
+      "title": "建筑物与不透水面混合区域",
+      "selection_score": 0.4501190185546875,
+      "selection_rule": "优先未使用的测试影像，在其512原生窗口中最大化min(count[0],count[1])/valid_pixels；同分按ID、行、列顺序取首个",
+      "target_class_ids": [
+        0,
+        1
+      ],
+      "target_present": true
+    }
+  ],
+  "figures": [
+    {
+      "feature_set": "SVM-1",
+      "region": "car",
+      "path": "figures/SVM-1_detail_car.png",
+      "id": "6_10",
+      "row": 5488,
+      "col": 3584,
+      "height": 512,
+      "width": 512
+    },
+    {
+      "feature_set": "SVM-2",
+      "region": "car",
+      "path": "figures/SVM-2_detail_car.png",
+      "id": "6_10",
+      "row": 5488,
+      "col": 3584,
+      "height": 512,
+      "width": 512
+    },
+    {
+      "feature_set": "SVM-3",
+      "region": "car",
+      "path": "figures/SVM-3_detail_car.png",
+      "id": "6_10",
+      "row": 5488,
+      "col": 3584,
+      "height": 512,
+      "width": 512
+    },
+    {
+      "feature_set": "SVM-4",
+      "region": "car",
+      "path": "figures/SVM-4_detail_car.png",
+      "id": "6_10",
+      "row": 5488,
+      "col": 3584,
+      "height": 512,
+      "width": 512
+    },
+    {
+      "feature_set": "SVM-1",
+      "region": "vegetation",
+      "path": "figures/SVM-1_detail_vegetation.png",
+      "id": "2_12",
+      "row": 1536,
+      "col": 1536,
+      "height": 512,
+      "width": 512
+    },
+    {
+      "feature_set": "SVM-2",
+      "region": "vegetation",
+      "path": "figures/SVM-2_detail_vegetation.png",
+      "id": "2_12",
+      "row": 1536,
+      "col": 1536,
+      "height": 512,
+      "width": 512
+    },
+    {
+      "feature_set": "SVM-3",
+      "region": "vegetation",
+      "path": "figures/SVM-3_detail_vegetation.png",
+      "id": "2_12",
+      "row": 1536,
+      "col": 1536,
+      "height": 512,
+      "width": 512
+    },
+    {
+      "feature_set": "SVM-4",
+      "region": "vegetation",
+      "path": "figures/SVM-4_detail_vegetation.png",
+      "id": "2_12",
+      "row": 1536,
+      "col": 1536,
+      "height": 512,
+      "width": 512
+    },
+    {
+      "feature_set": "SVM-1",
+      "region": "built",
+      "path": "figures/SVM-1_detail_built.png",
+      "id": "4_15",
+      "row": 2048,
+      "col": 5120,
+      "height": 512,
+      "width": 512
+    },
+    {
+      "feature_set": "SVM-2",
+      "region": "built",
+      "path": "figures/SVM-2_detail_built.png",
+      "id": "4_15",
+      "row": 2048,
+      "col": 5120,
+      "height": 512,
+      "width": 512
+    },
+    {
+      "feature_set": "SVM-3",
+      "region": "built",
+      "path": "figures/SVM-3_detail_built.png",
+      "id": "4_15",
+      "row": 2048,
+      "col": 5120,
+      "height": 512,
+      "width": 512
+    },
+    {
+      "feature_set": "SVM-4",
+      "region": "built",
+      "path": "figures/SVM-4_detail_built.png",
+      "id": "4_15",
+      "row": 2048,
+      "col": 5120,
+      "height": 512,
+      "width": 512
+    }
+  ]
+}

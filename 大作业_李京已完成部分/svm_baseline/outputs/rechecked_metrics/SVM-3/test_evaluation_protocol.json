@@ -1,0 +1,46 @@
+{
+  "subset": "test",
+  "split_sha256": "6efdf5691f8cf7e085b46f9b5491941489335689ece59eeb10912011bcc6bf33",
+  "data_py_sha256": "d15cfe72dd3752aeefe2d74627cb49da341ca232fd2dfb89f06a548a1e83316a",
+  "all_valid_pixels_evaluated": true,
+  "expected_valid_pixels": 216000000,
+  "prediction_pattern": "{id}/SVM-3.tif",
+  "tiles": [
+    {
+      "id": "2_12",
+      "prediction": "G:\\机器学习课程\\svm_baseline\\outputs\\test\\tiles\\2_12\\SVM-3.tif",
+      "valid_pixels": 36000000,
+      "truth_source": "G:\\机器学习课程\\svm_baseline\\outputs\\data\\labels_id\\2_12.tif"
+    },
+    {
+      "id": "2_13",
+      "prediction": "G:\\机器学习课程\\svm_baseline\\outputs\\test\\tiles\\2_13\\SVM-3.tif",
+      "valid_pixels": 36000000,
+      "truth_source": "G:\\机器学习课程\\svm_baseline\\outputs\\data\\labels_id\\2_13.tif"
+    },
+    {
+      "id": "3_11",
+      "prediction": "G:\\机器学习课程\\svm_baseline\\outputs\\test\\tiles\\3_11\\SVM-3.tif",
+      "valid_pixels": 36000000,
+      "truth_source": "G:\\机器学习课程\\svm_baseline\\outputs\\data\\labels_id\\3_11.tif"
+    },
+    {
+      "id": "3_12",
+      "prediction": "G:\\机器学习课程\\svm_baseline\\outputs\\test\\tiles\\3_12\\SVM-3.tif",
+      "valid_pixels": 36000000,
+      "truth_source": "G:\\机器学习课程\\svm_baseline\\outputs\\data\\labels_id\\3_12.tif"
+    },
+    {
+      "id": "4_15",
+      "prediction": "G:\\机器学习课程\\svm_baseline\\outputs\\test\\tiles\\4_15\\SVM-3.tif",
+      "valid_pixels": 36000000,
+      "truth_source": "G:\\机器学习课程\\svm_baseline\\outputs\\data\\labels_id\\4_15.tif"
+    },
+    {
+      "id": "6_10",
+      "prediction": "G:\\机器学习课程\\svm_baseline\\outputs\\test\\tiles\\6_10\\SVM-3.tif",
+      "valid_pixels": 36000000,
+      "truth_source": "G:\\机器学习课程\\svm_baseline\\outputs\\data\\labels_id\\6_10.tif"
+    }
+  ]
+}

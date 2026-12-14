@@ -1,0 +1,199 @@
+{
+  "protocol_version": 1,
+  "split_unit": "original_image",
+  "seed": 20261128,
+  "split_file": "G:\\机器学习课程\\svm_baseline\\outputs\\data\\split.json",
+  "split_sha256": "6efdf5691f8cf7e085b46f9b5491941489335689ece59eeb10912011bcc6bf33",
+  "manifest_sha256": "28cbe8c04e3bf2066cf751ada771de95ea46fecb9b948bf1acac4401ae0254cb",
+  "data_py_sha256": "d15cfe72dd3752aeefe2d74627cb49da341ca232fd2dfb89f06a548a1e83316a",
+  "required_for_all_models": [
+    "SVM、Transformer、自研网络使用同一 split.json，禁止原始影像跨子集。",
+    "采用下列相同六类编码及解码规则，不合并类别，红色是有效背景类别5。",
+    "标准化、筛选、PCA、抽样模型仅用训练数据拟合；测试集不能选择模型或超参数。",
+    "测试所有原始影像的全部有效像素；保留真实类别分布，不抽样测试像素。",
+    "从全测试集累计的6×6混淆矩阵计算指标，不平均各影像指标代替全幅指标。"
+  ],
+  "class_names": [
+    "不透水面",
+    "建筑物",
+    "低矮植被",
+    "树木",
+    "汽车",
+    "背景/其他"
+  ],
+  "class_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "official_rgb_palette": [
+    [
+      255,
+      255,
+      255
+    ],
+    [
+      0,
+      0,
+      255
+    ],
+    [
+      0,
+      255,
+      255
+    ],
+    [
+      0,
+      255,
+      0
+    ],
+    [
+      255,
+      255,
+      0
+    ],
+    [
+      255,
+      0,
+      0
+    ]
+  ],
+  "label_encoding": "uint8 单通道 0..5，255 仅作共同有效掩膜外的忽略值",
+  "label_directory": "G:\\机器学习课程\\svm_baseline\\outputs\\data\\labels_id",
+  "label_filename_pattern": "{id}.tif",
+  "label_rules": {
+    "default": "只接受官方RGB六色或明确0..5整数编码，未知颜色报错。",
+    "6_7": {
+      "exact_alias_rgb": [
+        252,
+        255,
+        0
+      ],
+      "class_id": 4,
+      "affected_pixels": 246304
+    },
+    "4_12": {
+      "method": "最近官方RGB调色板欧氏距离，仅该图启用",
+      "max_distance": 80,
+      "min_second_minus_first_distance": 128,
+      "audit_max_distance": 70.44146506142529,
+      "audit_min_second_minus_first_distance": 151.0918281475188,
+      "affected_pixels": 36000000,
+      "decision": "保留全部38景；全幅颜色簇可无歧义解码，所有模型共享该确定性规则。"
+    }
+  },
+  "valid_pixel_rule": "影像所有波段mask有效且有限，标签mask有效且按上述规则可解码；否则共同忽略255。所有地物边界保留。",
+  "prediction_requirement": "逐原始影像完整尺寸、单通道整数0..5；每个有效真值像素都必须有预测。禁止将预测255或NoData当作可排除的测试像素。",
+  "confusion_orientation": "行是真值，列是预测；六类顺序固定",
+  "metrics": {
+    "zero_division": 0,
+    "macro_average_classes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "oa": "sum(TP)/N",
+    "kappa": "(OA-pe)/(1-pe)，pe=sum(true_count*pred_count)/N^2",
+    "precision": "TP/(TP+FP)",
+    "recall": "TP/(TP+FN)",
+    "f1": "2TP/(2TP+FP+FN)",
+    "iou": "TP/(TP+FP+FN)",
+    "macro_f1": "六类F1算术平均，缺失/未定义类别按0参与",
+    "miou": "六类IoU算术平均，缺失/未定义类别按0参与",
+    "undefined_kappa": "置0并记录kappa_defined=false；不得静默解释为有效Kappa"
+  },
+  "subset_statistics": {
+    "train": {
+      "image_ids": [
+        "2_10",
+        "2_11",
+        "2_14",
+        "3_13",
+        "3_14",
+        "4_10",
+        "4_12",
+        "4_13",
+        "4_14",
+        "5_11",
+        "5_12",
+        "5_13",
+        "5_14",
+        "5_15",
+        "6_11",
+        "6_12",
+        "6_7",
+        "6_8",
+        "6_9",
+        "7_10",
+        "7_11",
+        "7_12",
+        "7_13",
+        "7_7",
+        "7_8",
+        "7_9"
+      ],
+      "n_images": 26,
+      "class_counts": [
+        272318012,
+        253185098,
+        202779988,
+        138108095,
+        17178521,
+        52430286
+      ],
+      "valid_pixels": 936000000,
+      "invalid_pixels": 0
+    },
+    "val": {
+      "image_ids": [
+        "3_10",
+        "4_11",
+        "5_10",
+        "6_13",
+        "6_14",
+        "6_15"
+      ],
+      "n_images": 6,
+      "class_counts": [
+        68147781,
+        51907401,
+        47710366,
+        36616486,
+        3949244,
+        7668722
+      ],
+      "valid_pixels": 216000000,
+      "invalid_pixels": 0
+    },
+    "test": {
+      "image_ids": [
+        "2_12",
+        "2_13",
+        "3_11",
+        "3_12",
+        "4_15",
+        "6_10"
+      ],
+      "n_images": 6,
+      "class_counts": [
+        64079173,
+        46337320,
+        58752806,
+        37516545,
+        3373025,
+        5941131
+      ],
+      "valid_pixels": 216000000,
+      "invalid_pixels": 0
+    }
+  },
+  "total_valid_pixels": 1368000000,
+  "source_data_unchanged": true,
+  "fingerprint_note": "源文件与输出缓存使用size+mtime_ns；解码实现、划分与manifest使用SHA256。"
+}

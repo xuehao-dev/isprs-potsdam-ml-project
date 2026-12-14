@@ -1,0 +1,20 @@
+{
+  "initial_training_samples": 1800,
+  "final_training_samples": 1800,
+  "models_changed": false,
+  "partial_test_interrupted": {
+    "tile": "2_12",
+    "blocks_completed": 10,
+    "total_blocks": 100,
+    "observed_seconds": 304.9,
+    "included_concurrent_temporary_profiling": true,
+    "final_metrics_generated": false
+  },
+  "actions": [
+    "同一SVC核距离使用cdist和原系数按类块计算",
+    "SVM1/2完全相同RGBIR去重并还原全部像素",
+    "每10块刷盘checkpoint",
+    "停止临时profile以减少资源争用"
+  ],
+  "reason": "降低全部216m测试像素四模型推断开销；不改变训练/验证选择或测试分布"
+}

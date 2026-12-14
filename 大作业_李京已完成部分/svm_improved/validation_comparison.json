@@ -1,0 +1,29 @@
+{
+  "candidates": [
+    {
+      "n": 6000,
+      "feature_set": "SVM-4-original",
+      "validation_macro_f1": 0.5525864108589346,
+      "validation_miou": 0.3991727644010295
+    },
+    {
+      "n": 6000,
+      "feature_set": "SVM-4",
+      "validation_macro_f1": 0.5868960075962862,
+      "validation_miou": 0.43174133748916393
+    },
+    {
+      "n": 12000,
+      "feature_set": "SVM-4-original",
+      "validation_macro_f1": 0.5659870492408191,
+      "validation_miou": 0.41200557321242787
+    },
+    {
+      "n": 12000,
+      "feature_set": "SVM-4",
+      "validation_macro_f1": 0.6060541425931795,
+      "validation_miou": 0.45084459527981396
+    }
+  ],
+  "test_used_for_selection": false
+}

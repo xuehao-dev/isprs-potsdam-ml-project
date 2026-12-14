@@ -1,0 +1,76 @@
+{
+  "python": "3.9.13 (main, Aug 25 2022, 23:51:50) [MSC v.1916 64 bit (AMD64)]",
+  "executable": "G:\\机器学习课程\\svm_baseline\\.venv\\Scripts\\python.exe",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "versions": {
+    "numpy": "1.21.5",
+    "scipy": "1.9.1",
+    "scikit-learn": "1.3.2",
+    "rasterio": "1.3.11",
+    "affine": "2.4.0",
+    "pandas": "1.4.4",
+    "matplotlib": "3.5.2",
+    "joblib": "1.5.3",
+    "psutil": "5.9.0",
+    "pytest": "7.1.2"
+  },
+  "cpu_logical": 16,
+  "cpu_physical": 8,
+  "memory_total": 14877257728,
+  "memory_available_at_start": 1875668992,
+  "disk": {
+    "total": 31006392320,
+    "used": 19524149248,
+    "free": 11482243072,
+    "percent": 63.0
+  },
+  "config": {
+    "seed": 20261128,
+    "train_samples": 1800,
+    "validation_per_image": 1200,
+    "candidate_per_image": 50000,
+    "block": 608,
+    "halo": 32,
+    "glcm_cell": 32,
+    "glcm_levels": 16,
+    "cv_folds": 3,
+    "jobs": 4,
+    "svc_cache_mb": 64,
+    "pca_components": null,
+    "prediction_jobs": 6,
+    "inference_batch_size": 1024,
+    "inference_engine": "vectorized_svc",
+    "linear_C": [
+      0.1,
+      1.0,
+      10.0
+    ],
+    "rbf_C": [
+      1.0,
+      10.0,
+      100.0
+    ],
+    "rbf_gamma": [
+      "scale",
+      0.01,
+      0.1
+    ],
+    "learning_sizes": [
+      300,
+      600,
+      1200,
+      1800
+    ],
+    "rationale": "可用内存约2GiB；1800训练像素，每类300；按原图三折CV，四线程；测试全有效像素。"
+  },
+  "argv": [
+    "run_experiment.py",
+    "test",
+    "--root",
+    "..",
+    "--out",
+    "outputs",
+    "--config",
+    "experiment_config.json"
+  ]
+}

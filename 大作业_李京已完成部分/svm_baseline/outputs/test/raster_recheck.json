@@ -1,0 +1,33 @@
+{
+  "rows": [
+    {
+      "feature_set": "SVM-1",
+      "full_prediction_files_rechecked": 6,
+      "valid_pixels": 216000000,
+      "confusion_identical": true,
+      "all_metrics_identical": true
+    },
+    {
+      "feature_set": "SVM-2",
+      "full_prediction_files_rechecked": 6,
+      "valid_pixels": 216000000,
+      "confusion_identical": true,
+      "all_metrics_identical": true
+    },
+    {
+      "feature_set": "SVM-3",
+      "full_prediction_files_rechecked": 6,
+      "valid_pixels": 216000000,
+      "confusion_identical": true,
+      "all_metrics_identical": true
+    },
+    {
+      "feature_set": "SVM-4",
+      "full_prediction_files_rechecked": 6,
+      "valid_pixels": 216000000,
+      "confusion_identical": true,
+      "all_metrics_identical": true
+    }
+  ],
+  "method": "独立共享评价CLI重新读取全部24幅已保存预测和共同真值，覆盖每组全部有效测试像素"
+}

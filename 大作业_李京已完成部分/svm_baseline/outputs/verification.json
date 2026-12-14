@@ -1,0 +1,18 @@
+{
+  "unit_tests": {
+    "passed": 29,
+    "failed": 0,
+    "duration_seconds": 16.34,
+    "command": "PYTHONDONTWRITEBYTECODE=1 PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 python -B -m pytest tests -q --basetemp tmp/pytest_final",
+    "coverage": [
+      "六类指标、缺类与非法编码",
+      "真实调色板及4_12/6_7专用规则",
+      "特征数学与halo一致性",
+      "同一SVC多核函数/PCA推理一致性",
+      "中断后仅重算未完成分块并恢复完整预测",
+      "报告拒绝把逐景中间指标冒充全测试"
+    ]
+  },
+  "native_equivalence_benchmark": "training/inference_benchmark.json",
+  "full_raster_recheck": "最终读取test/raster_recheck.json；未生成前不能视为已完成"
+}

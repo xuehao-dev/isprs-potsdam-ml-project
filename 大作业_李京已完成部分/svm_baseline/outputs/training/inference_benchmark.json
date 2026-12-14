@@ -1,0 +1,172 @@
+{
+  "engine": "frozen FastSVCPredictor: cdist for <=6 transformed dimensions, BLAS distance for larger dimensions; exact nonzero class blocks",
+  "protocol": "1800训练、1800普通、7200验证、50000不重复训练景像素、5000随机特征；每模型65800输入均与原生SVC比较，未改模型。",
+  "protocol_english": "Same fitted sklearn.SVC, full support vectors and original float64 kernel, dual coefficients and OVO votes. Native fallback for near-zero decision values. Compared on all train/control/validation rows, 50,000 unique real training-image pixels and 5,000 random feature vectors.",
+  "seed": 20261128,
+  "source_training_tile": "2_10",
+  "batch_size": 8192,
+  "blas_threads": 1,
+  "rows": [
+    {
+      "feature_set": "SVM-1",
+      "n_rows": 65800,
+      "n_support": 1437,
+      "native_seconds_blas1": 5.5866826,
+      "distance_backend": "cdist",
+      "vectorized": [
+        {
+          "blas_threads": 1,
+          "seconds": 0.9919226000000005,
+          "speedup": 5.63217593792096,
+          "mismatches": 0
+        }
+      ],
+      "model_sha256": "f376d9117eca43949df9286c7da49b0a19652b15c039f349fe83a4c29be1f125"
+    },
+    {
+      "feature_set": "SVM-2",
+      "n_rows": 65800,
+      "n_support": 1390,
+      "native_seconds_blas1": 5.5076094,
+      "distance_backend": "cdist",
+      "vectorized": [
+        {
+          "blas_threads": 1,
+          "seconds": 1.0693463000000012,
+          "speedup": 5.150445089677678,
+          "mismatches": 0
+        }
+      ],
+      "model_sha256": "ba87b29fe12523f46cad10536e0ee1a3c2e99b2837d35a9390824bb09e9c0796"
+    },
+    {
+      "feature_set": "SVM-3",
+      "n_rows": 65800,
+      "n_support": 1416,
+      "native_seconds_blas1": 6.190435600000001,
+      "distance_backend": "blas",
+      "vectorized": [
+        {
+          "blas_threads": 1,
+          "seconds": 1.407525200000002,
+          "speedup": 4.398099302236288,
+          "mismatches": 0
+        }
+      ],
+      "model_sha256": "2f0edbdce4cabbf2c36a7749d70e1a820d2ef79c7c81312179a7a5090490cbbd"
+    },
+    {
+      "feature_set": "SVM-4",
+      "n_rows": 65800,
+      "n_support": 1347,
+      "native_seconds_blas1": 5.705796199999998,
+      "distance_backend": "blas",
+      "vectorized": [
+        {
+          "blas_threads": 1,
+          "seconds": 1.3583783999999994,
+          "speedup": 4.200446797446132,
+          "mismatches": 0
+        }
+      ],
+      "model_sha256": "1f2924130974b9bc654b019a17f5254d0420409a3004602036c254c81dc0d06c"
+    }
+  ],
+  "sample_counts": {
+    "train": 1800,
+    "uniform": 1800,
+    "val": 7200,
+    "unique_training_tile_pixels": 50000,
+    "synthetic_feature_vectors": 5000
+  },
+  "n_comparisons_per_model": 65800,
+  "boundary_fallback_tolerance": 1e-07,
+  "source_sha256": "6dfa77644cbcd768fbc3b1121db429e935f09c9b769b8bcd2084c1c4c6b014fd",
+  "source_reference": "https://github.com/scikit-learn/scikit-learn/blob/1.3.2/sklearn/svm/src/libsvm/svm.cpp",
+  "previous_engine_rows": [
+    {
+      "feature_set": "SVM-1",
+      "n_rows": 65800,
+      "n_support": 1437,
+      "native_seconds_blas1": 6.1664867999999995,
+      "vectorized": [
+        {
+          "blas_threads": 1,
+          "seconds": 1.7058233999999999,
+          "speedup": 3.6149620177563517,
+          "mismatches": 0
+        },
+        {
+          "blas_threads": 2,
+          "seconds": 1.482698000000001,
+          "speedup": 4.158963457157152,
+          "mismatches": 0
+        }
+      ],
+      "model_sha256": "f376d9117eca43949df9286c7da49b0a19652b15c039f349fe83a4c29be1f125"
+    },
+    {
+      "feature_set": "SVM-2",
+      "n_rows": 65800,
+      "n_support": 1390,
+      "native_seconds_blas1": 6.099236199999998,
+      "vectorized": [
+        {
+          "blas_threads": 1,
+          "seconds": 1.8568373999999999,
+          "speedup": 3.284744372339764,
+          "mismatches": 0
+        },
+        {
+          "blas_threads": 2,
+          "seconds": 1.4692025999999991,
+          "speedup": 4.151392190566503,
+          "mismatches": 0
+        }
+      ],
+      "model_sha256": "ba87b29fe12523f46cad10536e0ee1a3c2e99b2837d35a9390824bb09e9c0796"
+    },
+    {
+      "feature_set": "SVM-3",
+      "n_rows": 65800,
+      "n_support": 1416,
+      "native_seconds_blas1": 6.592747899999999,
+      "vectorized": [
+        {
+          "blas_threads": 1,
+          "seconds": 1.665954799999998,
+          "speedup": 3.9573389986331007,
+          "mismatches": 0
+        },
+        {
+          "blas_threads": 2,
+          "seconds": 1.5157878000000018,
+          "speedup": 4.349387097587137,
+          "mismatches": 0
+        }
+      ],
+      "model_sha256": "2f0edbdce4cabbf2c36a7749d70e1a820d2ef79c7c81312179a7a5090490cbbd"
+    },
+    {
+      "feature_set": "SVM-4",
+      "n_rows": 65800,
+      "n_support": 1347,
+      "native_seconds_blas1": 6.152196599999996,
+      "vectorized": [
+        {
+          "blas_threads": 1,
+          "seconds": 1.719504300000004,
+          "speedup": 3.577889627842153,
+          "mismatches": 0
+        },
+        {
+          "blas_threads": 2,
+          "seconds": 1.5557724000000022,
+          "speedup": 3.9544322807114893,
+          "mismatches": 0
+        }
+      ],
+      "model_sha256": "1f2924130974b9bc654b019a17f5254d0420409a3004602036c254c81dc0d06c"
+    }
+  ]
+}

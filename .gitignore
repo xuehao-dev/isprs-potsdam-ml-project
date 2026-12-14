@@ -1,0 +1,37 @@
+# Raw ISPRS Potsdam dataset (~9.2 GB, place locally in repo root)
+4_Ortho_RGBIR/
+5_Labels_all/
+
+# Python virtual environments & caches
+.venv/
+.venv-v2/
+improved_env/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# IDE & OS / Office temporary files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+~$*
+
+# Large generated archives, rasters, sample caches & temp test fixtures
+*.zip
+*.zip.sha256
+**/deliverables/
+**/*.tif
+**/*.tiff
+**/*.npz
+**/tmp/
+
+# Duplicate course reference docs inside teammate folder (already kept at repo root)
+大作业_李京已完成部分/2. 研究生机器学习期末大作业-任务书.pdf
+大作业_李京已完成部分/3. 研究生机器学习期末大作业-报告模板.doc
+大作业_李京已完成部分/4.2 英文范文-*.pdf
+大作业_李京已完成部分/main.py
+大作业_李京已完成部分/svm_baseline/improved_v2/
+大作业_李京已完成部分/svm_improved/run_12000/figures/

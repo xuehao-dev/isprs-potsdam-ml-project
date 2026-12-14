@@ -1,0 +1,28 @@
+2026-12-07 22:03:01,930 SVC INFERENCE PARITY SVM-4 checked=61998 mismatches=0
+2026-12-07 22:03:01,973 RESUME TEST 2_12
+2026-12-07 22:03:01,976 RESUME TEST 2_13
+2026-12-07 22:03:01,977 RESUME TEST 3_11
+2026-12-07 22:03:01,979 RESUME TEST 3_12
+2026-12-07 22:03:01,980 TEST TILE 4_15 started, 36000000 pixels x 4 models
+2026-12-07 22:03:01,990 CPLE_AppDefined in top_potsdam_4_15_RGBIR.tif: TIFFReadDirectory:Sum of Photometric type-related color channels and ExtraSamples doesn't match SamplesPerPixel. Defining non-color channels as ExtraSamples.
+G:\机器学习课程\svm_improved\.venv\lib\site-packages\rasterio\__init__.py:333: NotGeoreferencedWarning: Dataset has no geotransform, gcps, or rpcs. The identity matrix will be returned.
+  dataset = DatasetReader(path, driver=driver, sharing=sharing, **kwargs)
+2026-12-07 22:03:02,099 CHECKPOINT RESUME 4_15 next_block=80
+2026-12-07 22:03:02,106 CPLE_AppDefined in TIFFReadDirectory:Sum of Photometric type-related color channels and ExtraSamples doesn't match SamplesPerPixel. Defining non-color channels as ExtraSamples.
+2026-12-07 22:08:26,947 TEST 4_15 blocks=90/100 elapsed=2395.7s
+2026-12-07 22:12:05,051 TEST 4_15 blocks=100/100 elapsed=2613.8s
+2026-12-07 22:12:09,283 TEST TILE 6_10 started, 36000000 pixels x 4 models
+2026-12-07 22:12:09,302 CPLE_AppDefined in top_potsdam_6_10_RGBIR.tif: TIFFReadDirectory:Sum of Photometric type-related color channels and ExtraSamples doesn't match SamplesPerPixel. Defining non-color channels as ExtraSamples.
+G:\机器学习课程\svm_improved\.venv\lib\site-packages\rasterio\__init__.py:333: NotGeoreferencedWarning: Dataset has no geotransform, gcps, or rpcs. The identity matrix will be returned.
+  dataset = DatasetReader(path, driver=driver, sharing=sharing, **kwargs)
+2026-12-07 22:12:09,414 CPLE_AppDefined in TIFFReadDirectory:Sum of Photometric type-related color channels and ExtraSamples doesn't match SamplesPerPixel. Defining non-color channels as ExtraSamples.
+2026-12-07 22:18:19,908 TEST 6_10 blocks=10/100 elapsed=370.6s
+2026-12-07 22:22:27,080 TEST 6_10 blocks=20/100 elapsed=617.8s
+2026-12-07 22:28:22,653 TEST 6_10 blocks=30/100 elapsed=973.4s
+2026-12-07 22:31:53,344 TEST 6_10 blocks=40/100 elapsed=1184.1s
+2026-12-07 22:37:01,295 TEST 6_10 blocks=50/100 elapsed=1492.0s
+2026-12-07 22:40:25,667 TEST 6_10 blocks=60/100 elapsed=1696.4s
+2026-12-07 22:45:33,441 TEST 6_10 blocks=70/100 elapsed=2004.2s
+2026-12-07 22:48:56,969 TEST 6_10 blocks=80/100 elapsed=2207.7s
+2026-12-07 22:54:03,702 TEST 6_10 blocks=90/100 elapsed=2514.4s
+2026-12-07 22:57:00,609 TEST 6_10 blocks=100/100 elapsed=2691.3s

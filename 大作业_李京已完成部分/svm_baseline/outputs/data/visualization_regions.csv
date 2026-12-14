@@ -1,0 +1,4 @@
+﻿region,id,row,col,height,width,valid_pixels,invalid_pixels,selection_score,selection_rule,target_present,class_0_pixels,class_1_pixels,class_2_pixels,class_3_pixels,class_4_pixels,class_5_pixels
+car,6_10,5488,3584,512,512,262144,0,0.1992034912109375,优先未使用的测试影像，在其512原生窗口中最大化count[4]/valid_pixels；同分按ID、行、列顺序取首个,True,164685,0,11062,34177,52220,0
+vegetation,2_12,1536,1536,512,512,262144,0,0.4881172180175781,"优先未使用的测试影像，在其512原生窗口中最大化min(count[2],count[3])/valid_pixels；同分按ID、行、列顺序取首个",True,1358,0,131878,127957,0,951
+built,4_15,2048,5120,512,512,262144,0,0.4501190185546875,"优先未使用的测试影像，在其512原生窗口中最大化min(count[0],count[1])/valid_pixels；同分按ID、行、列顺序取首个",True,117996,136343,643,6336,0,826

@@ -1,0 +1,85 @@
+{
+  "id": "2_11",
+  "image": "4_Ortho_RGBIR\\top_potsdam_2_11_RGBIR.tif",
+  "label": "5_Labels_all\\top_potsdam_2_11_label.tif",
+  "fingerprint": {
+    "image": {
+      "size": 145230102,
+      "mtime_ns": 1795746978000000000
+    },
+    "label": {
+      "size": 108037944,
+      "mtime_ns": 1795759022000000000
+    }
+  },
+  "height": 6000,
+  "width": 6000,
+  "bands": 4,
+  "band_order": [
+    "R",
+    "G",
+    "B",
+    "NIR"
+  ],
+  "band_order_evidence": "ISPRS 官方 RGBIR 产品说明，TIFF photometric 不足以自行确定",
+  "dtype": "uint8",
+  "band_min": [
+    16,
+    5,
+    5,
+    8
+  ],
+  "band_max": [
+    251.0,
+    252.0,
+    252.0,
+    245.0
+  ],
+  "label_bands": 3,
+  "label_encoding": "RGB",
+  "image_nodata": null,
+  "label_nodata": null,
+  "crs": "EPSG:32633",
+  "transform": [
+    0.05,
+    0.0,
+    367276.5,
+    0.0,
+    -0.05,
+    5808562.6,
+    0.0,
+    0.0,
+    1.0
+  ],
+  "aligned": true,
+  "label_pixel_only": true,
+  "alignment_basis": "same_id_same_shape",
+  "class_counts": [
+    8179469,
+    3639401,
+    13233674,
+    7772916,
+    290622,
+    2883918
+  ],
+  "invalid_pixels": 0,
+  "image_block_shapes": [
+    [
+      608,
+      608
+    ],
+    [
+      608,
+      608
+    ],
+    [
+      608,
+      608
+    ],
+    [
+      608,
+      608
+    ]
+  ],
+  "tfw_exists": true
+}
