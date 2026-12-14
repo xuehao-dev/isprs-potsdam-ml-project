@@ -1,0 +1,52 @@
+2026-12-14 19:09:20,572 INFO Shared protocol verified | split_sha256=6efdf5691f8c | train=26 val=6 test=6
+2026-12-14 19:09:20,573 INFO ========== STAGE: stats ==========
+2026-12-14 19:09:20,574 INFO Train-only band mean=[0.34000165473947713, 0.36249096823107035, 0.33646006986457744, 0.3786582800979843] std=[0.14161704203030692, 0.13857519179346625, 0.14334917571565195, 0.1431636296509404]
+2026-12-14 19:09:20,574 INFO ========== STAGE: train ==========
+2026-12-14 19:09:20,582 INFO Building SegFormer-B1 on device=cuda (amp=True)
+2026-12-14 19:09:23,322 INFO Model params=13.682M, single 512x512 inference=24.68 ms (40.5 FPS)
+2026-12-14 19:13:03,557 INFO Epoch 01/18 | train_loss=0.7506 | val_loss=0.5201 | val_OA=0.8234 | val_MacroF1=0.7569 | val_mIoU=0.6334 | lr=3.00e-05 | 220.1s *BEST*
+2026-12-14 19:16:44,239 INFO Epoch 02/18 | train_loss=0.5009 | val_loss=0.4532 | val_OA=0.8402 | val_MacroF1=0.7885 | val_mIoU=0.6709 | lr=6.00e-05 | 220.6s *BEST*
+2026-12-14 19:20:20,306 INFO Epoch 03/18 | train_loss=0.4414 | val_loss=0.4084 | val_OA=0.8546 | val_MacroF1=0.7888 | val_mIoU=0.6794 | lr=6.00e-05 | 216.0s *BEST*
+2026-12-14 19:25:27,289 INFO Epoch 04/18 | train_loss=0.4056 | val_loss=0.3705 | val_OA=0.8643 | val_MacroF1=0.8101 | val_mIoU=0.7022 | lr=5.94e-05 | 306.9s *BEST*
+2026-12-14 20:06:55,897 INFO Epoch 05/18 | train_loss=0.3918 | val_loss=0.3376 | val_OA=0.8761 | val_MacroF1=0.8258 | val_mIoU=0.7221 | lr=5.77e-05 | 2488.5s *BEST*
+2026-12-14 20:22:55,531 INFO Shared protocol verified | split_sha256=6efdf5691f8c | train=26 val=6 test=6
+2026-12-14 20:22:55,532 INFO ========== STAGE: stats ==========
+2026-12-14 20:22:55,533 INFO Train-only band mean=[0.34000165473947713, 0.36249096823107035, 0.33646006986457744, 0.3786582800979843] std=[0.14161704203030692, 0.13857519179346625, 0.14334917571565195, 0.1431636296509404]
+2026-12-14 20:22:55,533 INFO ========== STAGE: train ==========
+2026-12-14 20:22:55,541 INFO Building SegFormer-B1 on device=cuda (amp=True)
+2026-12-14 20:23:01,065 INFO Model params=13.682M, single 512x512 inference=21.54 ms (46.4 FPS)
+2026-12-14 20:23:01,178 INFO RESUMED from epoch 5 (best_epoch=5, best_val_mIoU=0.7221); continuing from epoch 6
+2026-12-14 20:24:56,899 INFO Epoch 06/18 | train_loss=0.3927 | val_loss=0.3469 | val_OA=0.8768 | val_MacroF1=0.8226 | val_mIoU=0.7187 | lr=5.49e-05 | 115.7s (no_improve=1/5)
+2026-12-14 20:27:01,643 INFO Epoch 07/18 | train_loss=0.3710 | val_loss=0.3594 | val_OA=0.8766 | val_MacroF1=0.8267 | val_mIoU=0.7228 | lr=5.12e-05 | 124.6s *BEST*
+2026-12-14 20:29:08,086 INFO Epoch 08/18 | train_loss=0.3480 | val_loss=0.3531 | val_OA=0.8755 | val_MacroF1=0.8317 | val_mIoU=0.7286 | lr=4.67e-05 | 126.4s *BEST*
+2026-12-14 20:31:01,439 INFO Epoch 09/18 | train_loss=0.3396 | val_loss=0.3228 | val_OA=0.8859 | val_MacroF1=0.8394 | val_mIoU=0.7392 | lr=4.15e-05 | 113.2s *BEST*
+2026-12-14 20:32:57,934 INFO Epoch 10/18 | train_loss=0.3245 | val_loss=0.3258 | val_OA=0.8843 | val_MacroF1=0.8367 | val_mIoU=0.7368 | lr=3.59e-05 | 116.5s (no_improve=1/5)
+2026-12-14 20:34:54,133 INFO Epoch 11/18 | train_loss=0.3163 | val_loss=0.3346 | val_OA=0.8884 | val_MacroF1=0.8412 | val_mIoU=0.7434 | lr=3.00e-05 | 116.1s *BEST*
+2026-12-14 20:36:47,428 INFO Epoch 12/18 | train_loss=0.3014 | val_loss=0.3274 | val_OA=0.8895 | val_MacroF1=0.8508 | val_mIoU=0.7539 | lr=2.41e-05 | 113.2s *BEST*
+2026-12-14 20:38:42,986 INFO Epoch 13/18 | train_loss=0.2955 | val_loss=0.3188 | val_OA=0.8889 | val_MacroF1=0.8429 | val_mIoU=0.7453 | lr=1.85e-05 | 115.6s (no_improve=1/5)
+2026-12-14 20:40:36,278 INFO Epoch 14/18 | train_loss=0.2960 | val_loss=0.3158 | val_OA=0.8929 | val_MacroF1=0.8381 | val_mIoU=0.7420 | lr=1.33e-05 | 113.3s (no_improve=2/5)
+2026-12-14 20:42:29,402 INFO Epoch 15/18 | train_loss=0.2836 | val_loss=0.3138 | val_OA=0.8916 | val_MacroF1=0.8471 | val_mIoU=0.7511 | lr=8.79e-06 | 113.1s (no_improve=3/5)
+2026-12-14 20:44:25,003 INFO Epoch 16/18 | train_loss=0.2810 | val_loss=0.3127 | val_OA=0.8934 | val_MacroF1=0.8474 | val_mIoU=0.7520 | lr=5.06e-06 | 115.6s (no_improve=4/5)
+2026-12-14 20:46:19,136 INFO Epoch 17/18 | train_loss=0.2873 | val_loss=0.3011 | val_OA=0.8957 | val_MacroF1=0.8518 | val_mIoU=0.7573 | lr=2.28e-06 | 114.0s *BEST*
+2026-12-14 20:48:12,019 INFO Epoch 18/18 | train_loss=0.2770 | val_loss=0.3076 | val_OA=0.8939 | val_MacroF1=0.8486 | val_mIoU=0.7532 | lr=1.20e-06 | 112.9s (no_improve=1/5)
+2026-12-14 20:48:12,037 INFO ========== STAGE: evaluate ==========
+2026-12-14 20:48:27,360 INFO TEST TILE 2_12 | OA=0.8996 | Kappa=0.8472 | Macro-F1=0.7931 | mIoU=0.7102 | 14.6s
+2026-12-14 20:48:42,417 INFO TEST TILE 2_13 | OA=0.8882 | Kappa=0.8529 | Macro-F1=0.8238 | mIoU=0.7283 | 14.5s
+2026-12-14 20:48:57,688 INFO TEST TILE 3_11 | OA=0.8954 | Kappa=0.8616 | Macro-F1=0.8737 | mIoU=0.7815 | 14.8s
+2026-12-14 20:49:12,597 INFO TEST TILE 3_12 | OA=0.8893 | Kappa=0.8552 | Macro-F1=0.8240 | mIoU=0.7274 | 14.4s
+2026-12-14 20:49:28,111 INFO TEST TILE 4_15 | OA=0.8985 | Kappa=0.8621 | Macro-F1=0.8145 | mIoU=0.7206 | 14.9s
+2026-12-14 20:49:43,023 INFO TEST TILE 6_10 | OA=0.9118 | Kappa=0.8738 | Macro-F1=0.8586 | mIoU=0.7651 | 14.4s
+2026-12-14 20:49:46,653 INFO TEST GLOBAL SegFormer-B1 | OA=0.8971 | Kappa=0.8646 | Macro-F1=0.8450 | mIoU=0.7511 | pixels=216000000 | 90.7s
+2026-12-14 20:49:46,673 INFO ========== STAGE: visualize ==========
+2026-12-14 20:50:50,647 INFO Shared protocol verified | split_sha256=6efdf5691f8c | train=26 val=6 test=6
+2026-12-14 20:50:50,648 INFO ========== STAGE: visualize ==========
+2026-12-14 20:51:04,873 INFO All figures generated in C:\Users\薛浩\Desktop\研究生课\机器学习_胡恒俊\期末大作业\transformer_baseline\outputs\figures
+2026-12-14 20:51:04,874 INFO ALL DONE (visualize) in 14.5s
+2026-12-14 20:51:24,156 INFO Shared protocol verified | split_sha256=6efdf5691f8c | train=26 val=6 test=6
+2026-12-14 20:51:24,157 INFO ========== STAGE: report ==========
+2026-12-14 20:51:24,162 INFO Report written to C:\Users\薛浩\Desktop\研究生课\机器学习_胡恒俊\期末大作业\transformer_baseline\outputs\report\Transformer实验报告初稿.md
+2026-12-14 20:51:24,163 INFO ALL DONE (report) in 0.2s
+2026-12-14 20:52:38,524 INFO Shared protocol verified | split_sha256=6efdf5691f8c | train=26 val=6 test=6
+2026-12-14 20:52:38,524 INFO ========== STAGE: visualize ==========
+2026-12-14 20:52:52,415 INFO All figures generated in C:\Users\薛浩\Desktop\研究生课\机器学习_胡恒俊\期末大作业\transformer_baseline\outputs\figures
+2026-12-14 20:52:52,417 INFO ALL DONE (visualize) in 14.1s

@@ -1,0 +1,7 @@
+{
+  "model": "SegFormer-B1",
+  "full_prediction_files_rechecked": 6,
+  "valid_pixels": 216000000,
+  "confusion_identical": true,
+  "passed": true
+}
