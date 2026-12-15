@@ -232,11 +232,11 @@ def build_svm_comparison(ctx: Dict, out_dir: Path, tf_metrics: Dict, model_name:
     candidates = [
         (
             "SVM-4 (基线, n=1800, 26D)",
-            repo_root / "大作业_李京已完成部分/svm_baseline/outputs/test/SVM-4_metrics.json",
+            repo_root / "大作业_已完成部分/svm_baseline/outputs/test/SVM-4_metrics.json",
         ),
         (
             "SVM-4 (多尺度改进, n=12000, 44D)",
-            repo_root / "大作业_李京已完成部分/svm_paper_target/run_12000/test/SVM-4_metrics.json",
+            repo_root / "大作业_已完成部分/svm_paper_target/run_12000/test/SVM-4_metrics.json",
         ),
     ]
 

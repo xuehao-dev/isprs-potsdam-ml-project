@@ -23,7 +23,7 @@ import win32com.client as win32
 
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
-SRC_DOC = REPO_ROOT / "大作业_李京已完成部分" / "3. 研究生机器学习期末大作业-报告.doc"
+SRC_DOC = REPO_ROOT / "大作业_已完成部分" / "3. 研究生机器学习期末大作业-报告.doc"
 OUT_DOCX = REPO_ROOT / "3. 研究生机器学习期末大作业-报告（SVM+Transformer）.docx"
 TF_OUT = REPO_ROOT / "transformer_baseline" / "outputs"
 SCRATCH_DIR = Path(r"C:\Users\薛浩\.gemini\antigravity\brain\cd4ad8a1-c53e-4e50-ab85-afccfaccdc5a\scratch")

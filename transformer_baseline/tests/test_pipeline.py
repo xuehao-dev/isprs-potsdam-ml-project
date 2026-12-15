@@ -11,7 +11,7 @@ import torch
 ROOT = Path(__file__).resolve().parents[1]
 REPO_ROOT = ROOT.parent
 sys.path.insert(0, str(ROOT))
-sys.path.insert(0, str(REPO_ROOT / "大作业_李京已完成部分/svm_baseline"))
+sys.path.insert(0, str(REPO_ROOT / "大作业_已完成部分/svm_baseline"))
 
 from transformer_pipeline.dataset import compute_grid_positions, make_blend_window, normalize_rgbir
 from transformer_pipeline.metrics import confusion_from_arrays, metrics_from_confusion

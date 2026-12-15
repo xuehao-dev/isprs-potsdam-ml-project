@@ -29,9 +29,11 @@ Thumbs.db
 **/tmp/
 
 # Duplicate course reference docs inside teammate folder (already kept at repo root)
-大作业_李京已完成部分/2. 研究生机器学习期末大作业-任务书.pdf
-大作业_李京已完成部分/3. 研究生机器学习期末大作业-报告模板.doc
-大作业_李京已完成部分/4.2 英文范文-*.pdf
-大作业_李京已完成部分/main.py
-大作业_李京已完成部分/svm_baseline/improved_v2/
-大作业_李京已完成部分/svm_improved/run_12000/figures/
+大作业_已完成部分/2. 研究生机器学习期末大作业-任务书.pdf
+大作业_已完成部分/3. 研究生机器学习期末大作业-报告模板.doc
+大作业_已完成部分/3. 研究生机器学习期末大作业-报告.doc
+大作业_已完成部分/3. 研究生机器学习期末大作业-报告（SVM+Transformer）.docx
+大作业_已完成部分/4.2 英文范文-*.pdf
+大作业_已完成部分/main.py
+大作业_已完成部分/svm_baseline/improved_v2/
+大作业_已完成部分/svm_improved/run_12000/figures/

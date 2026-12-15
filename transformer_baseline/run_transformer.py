@@ -80,7 +80,7 @@ def main():
         choices=["stats", "train", "evaluate", "visualize", "report", "all"],
         help="运行阶段（all 将依次执行 stats -> train -> evaluate -> visualize -> report）",
     )
-    parser.add_argument("--root", default="..", help="仓库根目录（包含 4_Ortho_RGBIR 与大作业_李京已完成部分）")
+    parser.add_argument("--root", default="..", help="仓库根目录（包含 4_Ortho_RGBIR 与大作业_已完成部分）")
     parser.add_argument("--out", default="outputs", help="输出目录")
     parser.add_argument("--config", default="configs/segformer_b1.json", help="配置文件路径")
     parser.add_argument("--shared-data", default=None, help="可选：自定义共享协议目录")

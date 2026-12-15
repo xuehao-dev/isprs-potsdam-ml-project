@@ -205,7 +205,7 @@ def plot_full_tile_segmentations(ctx: Dict, out_dir: Path, model_name: str, stri
     for tile_id in ctx["split"]["test"]:
         img_path, lbl_path = ctx["tile_paths"][tile_id]
         tf_pred_path = tiles_dir / tile_id / f"{model_name}.tif"
-        svm_pred_path = repo_root / f"大作业_李京已完成部分/svm_baseline/outputs/test/tiles/{tile_id}/SVM-4.tif"
+        svm_pred_path = repo_root / f"大作业_已完成部分/svm_baseline/outputs/test/tiles/{tile_id}/SVM-4.tif"
 
         img = tifffile.imread(str(img_path))[::stride_vis, ::stride_vis, :3]
         lbl = tifffile.imread(str(lbl_path))[::stride_vis, ::stride_vis]
@@ -252,7 +252,7 @@ def plot_hard_detail_regions(ctx: Dict, out_dir: Path, model_name: str) -> None:
     """复用李京审计锁定的难分区域坐标（建筑边界、汽车小目标、植被与阴影），绘制原生分辨率局部放大对比图。"""
     _setup_fonts()
     repo_root = Path(ctx["repo_root"])
-    regions_json = repo_root / "大作业_李京已完成部分/svm_baseline/outputs/data/visualization_regions.json"
+    regions_json = repo_root / "大作业_已完成部分/svm_baseline/outputs/data/visualization_regions.json"
     if not regions_json.exists():
         logging.warning("未找到共享难分区域文件: %s，跳过局部放大图", regions_json)
         return
@@ -273,8 +273,8 @@ def plot_hard_detail_regions(ctx: Dict, out_dir: Path, model_name: str) -> None:
 
         img_path, lbl_path = ctx["tile_paths"][tile_id]
         tf_pred_path = tiles_dir / tile_id / f"{model_name}.tif"
-        svm_base_path = repo_root / f"大作业_李京已完成部分/svm_baseline/outputs/test/tiles/{tile_id}/SVM-4.tif"
-        svm_ms_path = repo_root / f"大作业_李京已完成部分/svm_paper_target/run_12000/test/tiles/{tile_id}/SVM-4.tif"
+        svm_base_path = repo_root / f"大作业_已完成部分/svm_baseline/outputs/test/tiles/{tile_id}/SVM-4.tif"
+        svm_ms_path = repo_root / f"大作业_已完成部分/svm_paper_target/run_12000/test/tiles/{tile_id}/SVM-4.tif"
 
         img = tifffile.imread(str(img_path))[r0 : r0 + h, c0 : c0 + w, :3]
         lbl = tifffile.imread(str(lbl_path))[r0 : r0 + h, c0 : c0 + w]
@@ -337,7 +337,7 @@ def generate_all_visualizations(ctx: Dict, out_dir: Path, cfg: Dict) -> None:
         out_dir / "training" / "summary.json",
         figures_dir / "training_curves.png",
     )
-    svm_cm_csv = repo_root / "大作业_李京已完成部分/svm_baseline/outputs/test/SVM-4_confusion.csv"
+    svm_cm_csv = repo_root / "大作业_已完成部分/svm_baseline/outputs/test/SVM-4_confusion.csv"
     plot_confusion_matrices(
         out_dir / "test" / f"{model_name}_confusion.csv",
         svm_cm_csv,

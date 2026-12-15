@@ -13,7 +13,7 @@ import numpy as np
 import tifffile
 
 
-DEFAULT_SHARED_DATA_REL = Path("大作业_李京已完成部分/svm_baseline/outputs/data")
+DEFAULT_SHARED_DATA_REL = Path("大作业_已完成部分/svm_baseline/outputs/data")
 RGBIR_DIR_NAME = "4_Ortho_RGBIR"
 
 

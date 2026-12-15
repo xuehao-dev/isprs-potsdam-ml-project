@@ -50,8 +50,8 @@ conda run -n pyth310 python run_transformer.py report    --root .. --out outputs
 1. **共享划分与标签加载**：直接调用 `transformer_pipeline.protocol.load_shared_protocol(repo_root)` 与 `outputs/data/train_band_stats.json`，即可零误差对齐 `split.json`、`split.sha256` 与 38 景 `labels_id/*.tif`。
 2. **统一 6 类评价函数**：直接调用 `transformer_pipeline.metrics.confusion_from_arrays` / `metrics_from_confusion` / `save_metrics`（单元测试已保证与李京 `svm_pipeline/metrics.py` 数值精度 $10^{-14}$ 级完全一致）。
 3. **全幅测试集基线记录**：
-   - SVM-4 基线：`大作业_李京已完成部分/svm_baseline/outputs/test/SVM-4_metrics.json`
-   - SVM-4 多尺度改进版：`大作业_李京已完成部分/svm_paper_target/run_12000/test/SVM-4_metrics.json`
+   - SVM-4 基线：`大作业_已完成部分/svm_baseline/outputs/test/SVM-4_metrics.json`
+   - SVM-4 多尺度改进版：`大作业_已完成部分/svm_paper_target/run_12000/test/SVM-4_metrics.json`
    - SegFormer-B1 基线：`transformer_baseline/outputs/test/SegFormer-B1_metrics.json` 与 `outputs/training/training_history.csv`（可直接用于三模型同图训练曲线对比！）
 4. **标准 SegFormer 的已知短板**（详见 `outputs/report/Transformer实验报告初稿.md`）：
    - 少数类（汽车、背景/其他）在标准交叉熵下仍有显著提升空间；
